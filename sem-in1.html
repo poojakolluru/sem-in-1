@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #ffffe8;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: rgba(255, 255, 255, 0.491);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .top-header {
+            background-color: #6ffa41;
+            color: rgb(29, 28, 28);
+            text-align: center;
+            padding: 1rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        nav {
+            background-color: #b1b1b1;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        nav h1 {
+            margin: 0;
+            color: #ffffe8;
+            font-weight: 700;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            margin-left: 2rem;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        nav ul li a:hover {
+            color: #764ba2;
+        }
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: flex;
+            flex-wrap: nowrap; /* Keeps cards in a single row */
+            justify-content: space-around;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            margin: 1rem;
+            padding: 2rem;
+            width: calc(33% - 2rem);
+            min-width: 200px; /* Reduced to fit better without scrollbar */
+            flex-shrink: 1; /* Allows slight shrinking if needed */
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+        }
+        .card h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        .card p {
+            color: #666;
+        }
+        footer {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+        @media (max-width: 768px) {
+            .card {
+                width: calc(30% - 1rem); /* Adjusted to prevent overflow and scrollbar */
+                min-width: 150px; /* Smaller min-width for mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="top-header">
+            Welcome to Student Hub
+        </div>
+        <nav>
+            <h1>Student Hub</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="card">
+            <h2>Personal Info</h2>
+            <p>Name: Alex Johnson<br>Age: 20<br>Major: Computer Science<br>University: Tech University</p>
+        </div>
+        <div class="card">
+            <h2>Achievements</h2>
+            <p>Dean's List: 3 semesters<br>Hackathon Winner: 2023<br>Volunteer: Coding Bootcamp Mentor</p>
+        </div>
+        <div class="card">
+            <h2>Hobbies</h2>
+            <p>Gaming, Hiking, Reading Sci-Fi<br>Learning Guitar<br>Photography Enthusiast</p>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Student Profile. All rights reserved.</p>
+    </footer>
+</body>
+</html>
